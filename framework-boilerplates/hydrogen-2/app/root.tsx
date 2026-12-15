@@ -17,6 +17,7 @@ import resetStyles from './styles/reset.css';
 import appStyles from './styles/app.css';
 import {Layout} from '~/components/Layout';
 import tailwindCss from './styles/tailwind.css';
+import {Analytics} from '@vercel/analytics/remix';
 
 export function links() {
   return [
@@ -94,6 +95,7 @@ export default function App() {
         </Layout>
         <ScrollRestoration />
         <Scripts />
+        <Analytics />
       </body>
     </html>
   );
@@ -134,6 +136,7 @@ export function ErrorBoundary() {
         </Layout>
         <ScrollRestoration />
         <Scripts />
+        <Analytics />
       </body>
     </html>
   );
